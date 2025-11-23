@@ -11,6 +11,14 @@ class MyPageCard1 extends StatelessWidget {
         centerTitle: true,
         actions: const [],
       ),
+      body: SingleChildScrollView(
+        child: Container(
+          padding: const EdgeInsets.all(20.0),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+          ),
+        ),
+      ),
     );
   }
 }
