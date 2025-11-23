@@ -19,7 +19,10 @@ class MyPageCard1 extends StatelessWidget {
             children: [
               Card(
                 color: Colors.red,
-                child: Text('Card with color',style: TextStyle(fontSize: 16.0),),
+                child: Text(
+                  'Card with color',
+                  style: TextStyle(fontSize: 16.0),
+                ),
               ),
               SizedBox(height: 15.0),
               Text("Perbedaan Card dan Container"),
@@ -29,8 +32,39 @@ class MyPageCard1 extends StatelessWidget {
                   borderRadius: BorderRadius.circular(12.0),
                   color: Colors.red,
                 ),
-                child: Text("Container with color", style: TextStyle(fontSize: 16.0)),
+                child: Text(
+                  "Container with color",
+                  style: TextStyle(fontSize: 16.0),
+                ),
               ),
+              SizedBox(height: 15.0),
+              Card(
+                elevation: 8, //tinggi bayangan
+                color: Colors.yellow,
+                child: Text(
+                  "Tinggi bayangan Shadow",
+                  style: TextStyle(fontSize: 12.0),
+                ),
+              ),
+              SizedBox(height: 15.0),
+              Container(
+                decoration: BoxDecoration(
+                  color: Colors.yellow,
+                  borderRadius: BorderRadius.circular(16),
+                  boxShadow: [
+                    BoxShadow(
+                      color: Colors.black26,
+                      blurRadius: 10,
+                      offset: Offset(0, 4),
+                    ),
+                  ],
+                ),
+                child: Text(
+                  "Tinggi bayangan Shadow",
+                  style: TextStyle(fontSize: 12.0),
+                ),
+              ),
+              SizedBox(height: 15.0),
             ],
           ),
         ),
