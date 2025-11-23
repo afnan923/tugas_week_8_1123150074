@@ -67,20 +67,29 @@ class MyPageCard1 extends StatelessWidget {
               SizedBox(height: 15.0),
               Card(
                 elevation: 8,
-                child: Padding
-                //padding
-                (padding: const EdgeInsets.all(20.0),
-                //membuat column untuk menempatkan text title
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Text('Tentang Saya',
-                    style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
-                    
-                  ],
-                ),
-                ),
-              )
+                child:
+                    Padding
+                    //padding
+                    (
+                      padding: const EdgeInsets.all(20.0),
+                      //membuat column untuk menempatkan text title
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Text(
+                            'Tentang Saya',
+                            style: TextStyle(
+                              fontSize: 20,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 12),
+                          Text('Hai saya afnan dani alaudin saya sengat senang dengan teknologi dan informasi digital apalagi dengar kata blockchain yang membuat saya ingin terjun ke dunia crypto', style: TextStyle(fontSize: 15,color: Colors.grey[700],height: 1.5),textAlign: TextAlign.justify,
+                          ),
+                        ],
+                      ),
+                    ),
+              ),
             ],
           ),
         ),
