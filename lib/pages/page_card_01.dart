@@ -84,12 +84,33 @@ class MyPageCard1 extends StatelessWidget {
                             ),
                           ),
                           const SizedBox(height: 12),
-                          Text('Hai saya afnan dani alaudin saya sengat senang dengan teknologi dan informasi digital apalagi dengar kata blockchain yang membuat saya ingin terjun ke dunia crypto', style: TextStyle(fontSize: 15,color: Colors.grey[700],height: 1.5),textAlign: TextAlign.justify,
+                          Text(
+                            'Hai saya afnan dani alaudin saya sengat senang dengan teknologi dan informasi digital apalagi dengar kata blockchain yang membuat saya ingin terjun ke dunia crypto',
+                            style: TextStyle(
+                              fontSize: 15,
+                              color: Colors.grey[700],
+                              height: 1.5,
+                            ),
+                            textAlign: TextAlign.justify,
                           ),
                         ],
                       ),
                     ),
               ),
+              SizedBox(height: 15.0),
+              Card(
+                elevation: 8,
+                shadowColor: Colors.amber,
+                child: Container(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                    colors: [Colors.red,Colors.yellow],),
+                    
+                  ),
+                  child: Text("text",style: TextStyle(fontSize: 16)),
+                ),
+              )
             ],
           ),
         ),
