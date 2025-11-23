@@ -65,6 +65,22 @@ class MyPageCard1 extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 15.0),
+              Card(
+                elevation: 8,
+                child: Padding
+                //padding
+                (padding: const EdgeInsets.all(20.0),
+                //membuat column untuk menempatkan text title
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text('Tentang Saya',
+                    style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),),
+                    
+                  ],
+                ),
+                ),
+              )
             ],
           ),
         ),
