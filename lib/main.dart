@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_card/pages/page_card_01.dart';
 
 void main() {
   runApp(const MyApp());
@@ -9,6 +10,12 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return MaterialApp(
+      title: 'Card Latihan',
+      debugShowCheckedModeBanner: false,
+      //debugShowMaterialGrid: true,
+      theme: ThemeData(useMaterial3: true),
+      home: MyPageCard1(),
+    );
   }
 }
