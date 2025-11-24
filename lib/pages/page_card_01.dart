@@ -449,7 +449,7 @@ class MyPageCard1 extends StatelessWidget {
                                   ],
                                 ),
                                 Column(
-                                  crossAxisAlignment:CrossAxisAlignment.start,
+                                  crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     Text(
                                       'CVV',
@@ -467,12 +467,14 @@ class MyPageCard1 extends StatelessWidget {
                                     ),
                                   ],
                                 ),
-                                SizedBox(height: 50,),
-                                Text("MasterCard",
-                                style: TextStyle(
-                                  color: Colors.greenAccent,
-                                  fontWeight: FontWeight.bold
-                                ),),
+                                SizedBox(height: 50),
+                                Text(
+                                  "MasterCard",
+                                  style: TextStyle(
+                                    color: Colors.greenAccent,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
                               ],
                             ),
                           ),

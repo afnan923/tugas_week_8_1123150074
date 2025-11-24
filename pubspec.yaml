@@ -58,6 +58,9 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/monads aldi.png
+    - assets/images/1.png
+    - assets/images/2.png
+    - assets/images/3.png
 
   # To add assets to your application, add an assets section, like this:
   # assets:
