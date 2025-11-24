@@ -338,6 +338,22 @@ class MyPageCard1 extends StatelessWidget {
                         color: Colors.black,
                         borderRadius: BorderRadius.circular(15)
                       ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Padding(padding: const EdgeInsets.all(16.0),
+                        child: Align(
+                          alignment: Alignment.topCenter,
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Icon(Icons.credit_card, color: Colors.greenAccent, size: 32,),
+                            Icon(Icons.contactless,color: Colors.greenAccent,size: 32),
+                          ],
+                        ),
+                        ),)
+                        ],
+                      ),
                     )
                   ],
                 ),
