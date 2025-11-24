@@ -124,7 +124,7 @@ class MyPageCard1 extends StatelessWidget {
                         gradient: LinearGradient(begin: Alignment.topRight,
                         end: Alignment.bottomLeft,
                         colors: [Colors.amber, Colors.pink]),
-                        boxShadow: [BoxShadow(color: Color.fromARGB(255, 123, 0, 1),
+                        boxShadow: [BoxShadow(color: Color.fromARGB(255, 255, 85, 0),
                         blurRadius: 10,
                         offset: Offset(0, 5),
                         ),
