@@ -366,16 +366,36 @@ class MyPageCard1 extends StatelessWidget {
                               ),
                             ),
                           ),
+                          SizedBox(height: 15),
+                          Padding(
+                            padding: EdgeInsetsGeometry.symmetric(
+                              horizontal: 16,
+                            ),
+                            child: Text(
+                              "1111  2222  7777  8888",
+                              textAlign: TextAlign.start,
+                              style: TextStyle(
+                                fontSize: 20,
+                                color: Colors.greenAccent,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
                           SizedBox(height: 15,),
-                          Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 16),
-                          child: Text("1111  2222  7777  8888", 
-                          textAlign: TextAlign.start,
-                          style: TextStyle(
-                            fontSize: 20,
-                            color: Colors.greenAccent,
-                            fontWeight: FontWeight.bold
-                          ),),
-                          )
+                          Padding(
+                            padding: EdgeInsetsGeometry.symmetric(
+                              horizontal: 16,
+                            ),
+                            child: Text(
+                              "Afnan Dani Alaudin",
+                              textAlign: TextAlign.start,
+                              style: TextStyle(
+                                
+                                color: Colors.greenAccent,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                          ),
                         ],
                       ),
                     ),
