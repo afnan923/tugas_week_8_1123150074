@@ -103,15 +103,16 @@ class MyPageCard1 extends StatelessWidget {
                 shadowColor: Colors.amber,
                 child: Container(
                   decoration: BoxDecoration(
-                    gradient: LinearGradient(begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                    colors: [Colors.red,Colors.yellow],),
-                    
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [Colors.red, Colors.yellow],
+                    ),
                   ),
-                  child: Text("text",style: TextStyle(fontSize: 16)),
+                  child: Text("text", style: TextStyle(fontSize: 16)),
                 ),
               ),
-              SizedBox( height: 15.0),
+              SizedBox(height: 15.0),
               Card(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -121,20 +122,38 @@ class MyPageCard1 extends StatelessWidget {
                       width: 500,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(12),
-                        gradient: LinearGradient(begin: Alignment.topRight,
-                        end: Alignment.bottomLeft,
-                        colors: [Colors.amber, Colors.pink]),
-                        boxShadow: [BoxShadow(color: Color.fromARGB(255, 255, 85, 0),
-                        blurRadius: 10,
-                        offset: Offset(0, 5),
+                        gradient: LinearGradient(
+                          begin: Alignment.topRight,
+                          end: Alignment.bottomLeft,
+                          colors: [Colors.amber, Colors.pink],
                         ),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Color.fromARGB(255, 255, 85, 0),
+                            blurRadius: 10,
+                            offset: Offset(0, 5),
+                          ),
                         ],
                       ),
-                      
-                    )
+                      child: Column(
+                        children: [
+                          Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Container(
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                border: Border.all(
+                                  color: Color.fromARGB(255, 47, 0, 255),width: 5
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
                   ],
                 ),
-              )
+              ),
             ],
           ),
         ),
