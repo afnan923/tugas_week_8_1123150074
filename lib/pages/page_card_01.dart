@@ -386,35 +386,69 @@ class MyPageCard1 extends StatelessWidget {
                             padding: EdgeInsetsGeometry.symmetric(
                               horizontal: 16,
                             ),
-                            child: Text(
-                              "Afnan Dani Alaudin",
-                              textAlign: TextAlign.start,
-                              style: TextStyle(
-                                color: Colors.greenAccent,
-                                fontWeight: FontWeight.bold,
-                              ),
+
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Text(
+                                  "Afnan Dani Alaudin",
+                                  textAlign: TextAlign.start,
+                                  style: TextStyle(
+                                    color: Colors.greenAccent,
+                                    fontWeight: FontWeight.bold,
+                                  ),
+                                ),
+                                Stack(
+                                  children: [
+                                    Container(
+                                      width: 30,
+                                      height: 30,
+                                      decoration: const BoxDecoration(
+                                        color: Color(0xFFEB001B),
+                                        shape: BoxShape.circle,
+                                      ),
+                                    ),
+                                    Container(
+                                      margin: EdgeInsets.only(left: 15),
+                                      width: 30,
+                                      height: 30,
+                                      decoration: BoxDecoration(
+                                        color: Color(0xFFF79E1B),
+                                        shape: BoxShape.circle,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ],
                             ),
                           ),
-                          Stack(
-                            children: [
-                              Container(
-                                width: 30,
-                                height: 30,
-                                decoration: const BoxDecoration(
-                                  color: Color(0xFFEB001B),
-                                  shape: BoxShape.circle,
+                          Padding(
+                            padding: EdgeInsetsGeometry.symmetric(
+                              horizontal: 16,
+                            ),
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              children: [
+                                Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      "Expiry Date",
+                                      style: TextStyle(
+                                        color: Colors.greenAccent,
+                                        fontSize: 10.0,
+                                      ),
+                                    ),
+                                    Text('07/2029',
+                                    style: TextStyle(
+                                      color: Colors.greenAccent,
+                                      fontWeight: FontWeight.bold
+                                    ),
+                                    ),
+                                  ],
                                 ),
-                              ),
-                              Container(
-                                margin: EdgeInsets.only(left: 15),
-                                width: 30,
-                                height: 30,
-                                decoration: BoxDecoration(
-                                  color: Color(0xFFF79E1B),
-                                  shape: BoxShape.circle,
-                                ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ],
                       ),
