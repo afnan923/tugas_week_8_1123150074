@@ -311,7 +311,12 @@ class MyPageCard1 extends StatelessWidget {
                           color: Colors.black,
                           fontWeight: FontWeight.bold
                         ),),
-                      )
+                        subtitle: Text('Monad',
+                        style: TextStyle(
+                          color: Colors.black
+                        ),),
+                      ),
+                      Padding(padding: padding)
                     ],
                   ),
                 ),
