@@ -110,6 +110,25 @@ class MyPageCard1 extends StatelessWidget {
                   ),
                   child: Text("text",style: TextStyle(fontSize: 16)),
                 ),
+              ),
+              SizedBox( height: 15.0),
+              Card(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Container(
+                      height: 400,
+                      width: 500,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                        gradient: LinearGradient(begin: Alignment.topRight,
+                        end: Alignment.bottomLeft,
+                        colors: [Colors.amber, Colors.pink]),
+                        
+                      ),
+                    )
+                  ],
+                ),
               )
             ],
           ),
