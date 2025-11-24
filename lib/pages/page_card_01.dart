@@ -6,10 +6,7 @@ class MyPageCard1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text("Card"),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: const Text("Card"), centerTitle: true),
       body: SingleChildScrollView(
         child: Container(
           padding: const EdgeInsets.all(20.0),
@@ -164,8 +161,9 @@ class MyPageCard1 extends StatelessWidget {
                                 child: CircleAvatar(
                                   radius: 70,
                                   backgroundColor: Colors.white,
-                                  foregroundImage:
-                                      AssetImage('assets/images/monads aldi.png'),
+                                  foregroundImage: AssetImage(
+                                    'assets/images/monads aldi.png',
+                                  ),
                                 ),
                               ),
                             ),
@@ -258,11 +256,12 @@ class MyPageCard1 extends StatelessWidget {
                                     ),
                                   ],
                                 ),
-                                SizedBox(height: 40,
-                                child: VerticalDivider(
-                                  thickness: 1,
-                                  color: Colors.greenAccent,
-                                ),
+                                SizedBox(
+                                  height: 40,
+                                  child: VerticalDivider(
+                                    thickness: 1,
+                                    color: Colors.greenAccent,
+                                  ),
                                 ),
                                 Column(
                                   children: [
@@ -274,7 +273,7 @@ class MyPageCard1 extends StatelessWidget {
                                         fontWeight: FontWeight.bold,
                                       ),
                                     ),
-                                    SizedBox(height: 5,),
+                                    SizedBox(height: 5),
                                     Text(
                                       "Repository",
                                       style: TextStyle(
@@ -283,7 +282,7 @@ class MyPageCard1 extends StatelessWidget {
                                       ),
                                     ),
                                   ],
-                                )
+                                ),
                               ],
                             ),
                           ),
@@ -293,7 +292,7 @@ class MyPageCard1 extends StatelessWidget {
                   ],
                 ),
               ),
-              SizedBox(height: 30,),
+              SizedBox(height: 30),
               Card(
                 color: Colors.blueAccent,
                 elevation: 10,
@@ -306,25 +305,29 @@ class MyPageCard1 extends StatelessWidget {
                     children: [
                       ListTile(
                         leading: Image.asset('assets/images/monads aldi.png'),
-                        title: Text('A Lot',
-                        style: TextStyle(
-                          color: Colors.black,
-                          fontWeight: FontWeight.bold
-                        ),),
-                        subtitle: Text('Monad',
-                        style: TextStyle(
-                          color: Colors.black
-                        ),),
+                        title: Text(
+                          'A Lot',
+                          style: TextStyle(
+                            color: Colors.black,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        subtitle: Text(
+                          'Monad',
+                          style: TextStyle(color: Colors.black),
+                        ),
                       ),
-                      Padding(padding: EdgeInsetsGeometry.all(16.0),
-                      child: Text('Whats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\n'),
+                      Padding(
+                        padding: EdgeInsetsGeometry.all(16.0),
+                        child: Text(
+                          'Whats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\n',
+                        ),
                       ),
                     ],
                   ),
                 ),
               ),
               SizedBox(height: 20),
-
 
               //CREDIT CARD
               Card(
@@ -336,28 +339,49 @@ class MyPageCard1 extends StatelessWidget {
                       width: 350,
                       decoration: BoxDecoration(
                         color: Colors.black,
-                        borderRadius: BorderRadius.circular(15)
+                        borderRadius: BorderRadius.circular(15),
                       ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Padding(padding: const EdgeInsets.all(16.0),
-                        child: Align(
-                          alignment: Alignment.topCenter,
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                          children: [
-                            Icon(Icons.credit_card, color: Colors.greenAccent, size: 32,),
-                            Icon(Icons.contactless,color: Colors.greenAccent,size: 32),
-                          ],
-                        ),
-                        ),)
+                          Padding(
+                            padding: const EdgeInsets.all(16.0),
+                            child: Align(
+                              alignment: Alignment.topCenter,
+                              child: Row(
+                                mainAxisAlignment:
+                                    MainAxisAlignment.spaceBetween,
+                                children: [
+                                  Icon(
+                                    Icons.credit_card,
+                                    color: Colors.greenAccent,
+                                    size: 32,
+                                  ),
+                                  Icon(
+                                    Icons.contactless,
+                                    color: Colors.greenAccent,
+                                    size: 32,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                          SizedBox(height: 15,),
+                          Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 16),
+                          child: Text("1111  2222  7777  8888", 
+                          textAlign: TextAlign.start,
+                          style: TextStyle(
+                            fontSize: 20,
+                            color: Colors.greenAccent,
+                            fontWeight: FontWeight.bold
+                          ),),
+                          )
                         ],
                       ),
-                    )
+                    ),
                   ],
                 ),
-              )
+              ),
             ],
           ),
         ),
