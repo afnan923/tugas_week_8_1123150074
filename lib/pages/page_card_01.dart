@@ -146,6 +146,13 @@ class MyPageCard1 extends StatelessWidget {
                                   color: Color.fromARGB(255, 47, 0, 255),width: 5
                                 ),
                               ),
+                              child: Center(
+                                child: CircleAvatar(
+                                  radius: 70,
+                                  backgroundColor: Colors.white,
+                                  foregroundImage: AssetImage('assets/images/monads aldi.png'),
+                                ),
+                              ),
                             ),
                           ),
                         ],
