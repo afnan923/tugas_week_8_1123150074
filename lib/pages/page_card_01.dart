@@ -381,7 +381,7 @@ class MyPageCard1 extends StatelessWidget {
                               ),
                             ),
                           ),
-                          SizedBox(height: 15,),
+                          SizedBox(height: 15),
                           Padding(
                             padding: EdgeInsetsGeometry.symmetric(
                               horizontal: 16,
@@ -402,11 +402,20 @@ class MyPageCard1 extends StatelessWidget {
                                 height: 30,
                                 decoration: const BoxDecoration(
                                   color: Color(0xFFEB001B),
-                                  shape: BoxShape.circle
+                                  shape: BoxShape.circle,
                                 ),
-                              )
+                              ),
+                              Container(
+                                margin: EdgeInsets.only(left: 15),
+                                width: 30,
+                                height: 30,
+                                decoration: BoxDecoration(
+                                  color: Color(0xFFF79E1B),
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
                             ],
-                          )
+                          ),
                         ],
                       ),
                     ),
