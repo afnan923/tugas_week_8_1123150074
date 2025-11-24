@@ -175,7 +175,13 @@ class MyPageCard1 extends StatelessWidget {
                               color: Colors.greenAccent,
                               borderRadius: BorderRadius.circular(20),
                             ),
-                            
+                            child: Padding(padding: const EdgeInsets.all(9),
+                            child: Text('Learning Flutter Blockchain',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              color: Colors.black,
+                              fontWeight: FontWeight.w400
+                            ),),),
                           )
                         ],
                       ),
