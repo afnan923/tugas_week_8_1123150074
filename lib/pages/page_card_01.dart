@@ -334,6 +334,10 @@ class MyPageCard1 extends StatelessWidget {
                     Container(
                       height: 220,
                       width: 350,
+                      decoration: BoxDecoration(
+                        color: Colors.black,
+                        borderRadius: BorderRadius.circular(15)
+                      ),
                     )
                   ],
                 ),
