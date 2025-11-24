@@ -316,11 +316,18 @@ class MyPageCard1 extends StatelessWidget {
                           color: Colors.black
                         ),),
                       ),
-                      Padding(padding: padding)
+                      Padding(padding: EdgeInsetsGeometry.all(16.0),
+                      child: Text('Whats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\nWhats Your Project (Monad)\n Monad Monad Monad\n'),
+                      ),
                     ],
                   ),
                 ),
-              )
+              ),
+              SizedBox(height: 20),
+
+
+              //CREDIT CARD
+              
             ],
           ),
         ),
