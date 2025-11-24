@@ -390,12 +390,23 @@ class MyPageCard1 extends StatelessWidget {
                               "Afnan Dani Alaudin",
                               textAlign: TextAlign.start,
                               style: TextStyle(
-                                
                                 color: Colors.greenAccent,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
                           ),
+                          Stack(
+                            children: [
+                              Container(
+                                width: 30,
+                                height: 30,
+                                decoration: const BoxDecoration(
+                                  color: Color(0xFFEB001B),
+                                  shape: BoxShape.circle
+                                ),
+                              )
+                            ],
+                          )
                         ],
                       ),
                     ),
