@@ -167,7 +167,16 @@ class MyPageCard1 extends StatelessWidget {
                               fontSize: 30,
                             ),
                           ),
-                          
+                          SizedBox(height: 10,),
+                          Container(
+                            height: 40,
+                            width: 150,
+                            decoration: BoxDecoration(
+                              color: Colors.greenAccent,
+                              borderRadius: BorderRadius.circular(20),
+                            ),
+                            
+                          )
                         ],
                       ),
                     ),
