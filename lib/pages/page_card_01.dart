@@ -9,7 +9,6 @@ class MyPageCard1 extends StatelessWidget {
       appBar: AppBar(
         title: const Text("Card"),
         centerTitle: true,
-        actions: const [],
       ),
       body: SingleChildScrollView(
         child: Container(
@@ -19,39 +18,51 @@ class MyPageCard1 extends StatelessWidget {
             children: [
               Card(
                 color: Colors.red,
-                child: Text(
-                  'Card with color',
-                  style: TextStyle(fontSize: 16.0),
+                child: const Padding(
+                  padding: EdgeInsets.all(8.0),
+                  child: Text(
+                    'Card with color',
+                    style: TextStyle(fontSize: 16.0),
+                  ),
                 ),
               ),
-              SizedBox(height: 15.0),
-              Text("Perbedaan Card dan Container"),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
+              const Text("Perbedaan Card dan Container"),
+              const SizedBox(height: 15.0),
+
               Container(
+                padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(12.0),
                   color: Colors.red,
                 ),
-                child: Text(
+                child: const Text(
                   "Container with color",
                   style: TextStyle(fontSize: 16.0),
                 ),
               ),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
               Card(
-                elevation: 8, //tinggi bayangan
+                elevation: 8,
                 color: Colors.yellow,
-                child: Text(
-                  "Tinggi bayangan Shadow",
-                  style: TextStyle(fontSize: 12.0),
+                child: const Padding(
+                  padding: EdgeInsets.all(8.0),
+                  child: Text(
+                    "Tinggi bayangan Shadow",
+                    style: TextStyle(fontSize: 12.0),
+                  ),
                 ),
               ),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
               Container(
+                padding: const EdgeInsets.all(8),
                 decoration: BoxDecoration(
                   color: Colors.yellow,
                   borderRadius: BorderRadius.circular(16),
-                  boxShadow: [
+                  boxShadow: const [
                     BoxShadow(
                       color: Colors.black26,
                       blurRadius: 10,
@@ -59,75 +70,77 @@ class MyPageCard1 extends StatelessWidget {
                     ),
                   ],
                 ),
-                child: Text(
+                child: const Text(
                   "Tinggi bayangan Shadow",
                   style: TextStyle(fontSize: 12.0),
                 ),
               ),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
+              // Card Tentang Saya
               Card(
                 elevation: 8,
-                child:
-                    Padding
-                    //padding
-                    (
-                      padding: const EdgeInsets.all(20.0),
-                      //membuat column untuk menempatkan text title
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          const Text(
-                            'Tentang Saya',
-                            style: TextStyle(
-                              fontSize: 20,
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                          const SizedBox(height: 12),
-                          Text(
-                            'Hai saya afnan dani alaudin saya sengat senang dengan teknologi dan informasi digital apalagi dengar kata blockchain yang membuat saya ingin terjun ke dunia crypto',
-                            style: TextStyle(
-                              fontSize: 15,
-                              color: Colors.grey[700],
-                              height: 1.5,
-                            ),
-                            textAlign: TextAlign.justify,
-                          ),
-                        ],
+                child: Padding(
+                  padding: const EdgeInsets.all(20.0),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        'Tentang Saya',
+                        style: TextStyle(
+                          fontSize: 20,
+                          fontWeight: FontWeight.bold,
+                        ),
                       ),
-                    ),
+                      const SizedBox(height: 12),
+                      Text(
+                        'Hai saya afnan dani alaudin saya sangat senang dengan teknologi dan informasi digital apalagi mendengar kata blockchain yang membuat saya ingin terjun ke dunia crypto.',
+                        style: TextStyle(
+                          fontSize: 15,
+                          color: Colors.grey[700],
+                          height: 1.5,
+                        ),
+                        textAlign: TextAlign.justify,
+                      ),
+                    ],
+                  ),
+                ),
               ),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
+              // Card Gradient
               Card(
                 elevation: 8,
                 shadowColor: Colors.amber,
                 child: Container(
-                  decoration: BoxDecoration(
+                  padding: const EdgeInsets.all(12),
+                  decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       begin: Alignment.topLeft,
                       end: Alignment.bottomRight,
                       colors: [Colors.red, Colors.yellow],
                     ),
                   ),
-                  child: Text("text", style: TextStyle(fontSize: 16)),
+                  child: const Text("text", style: TextStyle(fontSize: 16)),
                 ),
               ),
-              SizedBox(height: 15.0),
+              const SizedBox(height: 15.0),
+
+              // Profile Card
               Card(
                 child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Container(
                       height: 400,
-                      width: 500,
+                      width: double.infinity,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(12),
-                        gradient: LinearGradient(
+                        gradient: const LinearGradient(
                           begin: Alignment.topRight,
                           end: Alignment.bottomLeft,
                           colors: [Colors.amber, Colors.pink],
                         ),
-                        boxShadow: [
+                        boxShadow: const [
                           BoxShadow(
                             color: Color.fromARGB(255, 255, 85, 0),
                             blurRadius: 10,
@@ -147,19 +160,19 @@ class MyPageCard1 extends StatelessWidget {
                                   width: 5,
                                 ),
                               ),
-                              child: Center(
+                              child: const Center(
                                 child: CircleAvatar(
                                   radius: 70,
                                   backgroundColor: Colors.white,
-                                  foregroundImage: AssetImage(
-                                    'assets/images/monads aldi.png',
-                                  ),
+                                  foregroundImage:
+                                      AssetImage('assets/images/monads aldi.png'),
                                 ),
                               ),
                             ),
                           ),
-                          SizedBox(height: 5),
-                          Text(
+                          const SizedBox(height: 5),
+
+                          const Text(
                             'Afnan Dani Alaudin',
                             style: TextStyle(
                               color: Colors.white,
@@ -167,22 +180,113 @@ class MyPageCard1 extends StatelessWidget {
                               fontSize: 30,
                             ),
                           ),
-                          SizedBox(height: 10,),
+
+                          const SizedBox(height: 10),
+
                           Container(
                             height: 40,
-                            width: 150,
+                            width: 180,
                             decoration: BoxDecoration(
                               color: Colors.greenAccent,
                               borderRadius: BorderRadius.circular(20),
                             ),
-                            child: Padding(padding: const EdgeInsets.all(9),
-                            child: Text('Learning Flutter Blockchain',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              color: Colors.black,
-                              fontWeight: FontWeight.w400
-                            ),),),
-                          )
+                            child: const Center(
+                              child: Text(
+                                'Learning Flutter Blockchain',
+                                textAlign: TextAlign.center,
+                                style: TextStyle(
+                                  color: Colors.black,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(height: 15),
+
+                          // Followers - Experience Row
+                          Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                Column(
+                                  children: const [
+                                    Text(
+                                      "47",
+                                      style: TextStyle(
+                                        fontSize: 22.0,
+                                        color: Colors.greenAccent,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                    SizedBox(height: 5),
+                                    Text(
+                                      "Followers",
+                                      style: TextStyle(
+                                        fontSize: 14.0,
+                                        color: Colors.greenAccent,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+
+                                SizedBox(
+                                  height: 40,
+                                  child: VerticalDivider(
+                                    thickness: 1,
+                                    color: Color.fromRGBO(255, 123, 0, 1),
+                                  ),
+                                ),
+
+                                Column(
+                                  children: const [
+                                    Text(
+                                      "8 Weeks",
+                                      style: TextStyle(
+                                        fontSize: 22.0,
+                                        color: Colors.greenAccent,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                    SizedBox(height: 5),
+                                    Text(
+                                      "Experience",
+                                      style: TextStyle(
+                                        fontSize: 14,
+                                        color: Colors.greenAccent,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                SizedBox(height: 40,
+                                child: VerticalDivider(
+                                  thickness: 1,
+                                  color: Colors.greenAccent,
+                                ),
+                                ),
+                                Column(
+                                  children: [
+                                    Text(
+                                      "30++",
+                                      style: TextStyle(
+                                        fontSize: 22.0,
+                                        color: Colors.greenAccent,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                    SizedBox(height: 5,),
+                                    Text(
+                                      "Repository",
+                                      style: TextStyle(
+                                        fontSize: 14,
+                                        color: Colors.greenAccent,
+                                      ),
+                                    ),
+                                  ],
+                                )
+                              ],
+                            ),
+                          ),
                         ],
                       ),
                     ),
