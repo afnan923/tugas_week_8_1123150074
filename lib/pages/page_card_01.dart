@@ -293,6 +293,29 @@ class MyPageCard1 extends StatelessWidget {
                   ],
                 ),
               ),
+              SizedBox(height: 30,),
+              Card(
+                color: Colors.blueAccent,
+                elevation: 10,
+                margin: EdgeInsets.all(16),
+                child: Container(
+                  height: 500,
+                  width: 500,
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      ListTile(
+                        leading: Image.asset('assets/images/monads aldi.png'),
+                        title: Text('A Lot',
+                        style: TextStyle(
+                          color: Colors.black,
+                          fontWeight: FontWeight.bold
+                        ),),
+                      )
+                    ],
+                  ),
+                ),
+              )
             ],
           ),
         ),
