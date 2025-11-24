@@ -439,14 +439,40 @@ class MyPageCard1 extends StatelessWidget {
                                         fontSize: 10.0,
                                       ),
                                     ),
-                                    Text('07/2029',
-                                    style: TextStyle(
-                                      color: Colors.greenAccent,
-                                      fontWeight: FontWeight.bold
-                                    ),
+                                    Text(
+                                      '07/2029',
+                                      style: TextStyle(
+                                        color: Colors.greenAccent,
+                                        fontWeight: FontWeight.bold,
+                                      ),
                                     ),
                                   ],
                                 ),
+                                Column(
+                                  crossAxisAlignment:CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      'CVV',
+                                      style: TextStyle(
+                                        color: Colors.greenAccent,
+                                        fontSize: 10,
+                                      ),
+                                    ),
+                                    Text(
+                                      '9797',
+                                      style: TextStyle(
+                                        color: Colors.greenAccent,
+                                        fontWeight: FontWeight.bold,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                SizedBox(height: 50,),
+                                Text("MasterCard",
+                                style: TextStyle(
+                                  color: Colors.greenAccent,
+                                  fontWeight: FontWeight.bold
+                                ),),
                               ],
                             ),
                           ),
