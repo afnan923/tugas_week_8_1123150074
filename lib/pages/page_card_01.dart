@@ -327,7 +327,9 @@ class MyPageCard1 extends StatelessWidget {
 
 
               //CREDIT CARD
-              
+              Card(
+                elevation: 20,
+              )
             ],
           ),
         ),
