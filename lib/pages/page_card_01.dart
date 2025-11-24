@@ -329,6 +329,14 @@ class MyPageCard1 extends StatelessWidget {
               //CREDIT CARD
               Card(
                 elevation: 20,
+                child: Column(
+                  children: [
+                    Container(
+                      height: 220,
+                      width: 350,
+                    )
+                  ],
+                ),
               )
             ],
           ),
